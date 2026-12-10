@@ -4,15 +4,15 @@
     "url": "https://www.incontextsolutions.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.incontextsolutions.com.ico",
     "slug": "public-website",
-    "status": "down",
+    "status": "up",
     "uptime": "99.69%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "99.06%",
+    "uptimeWeek": "99.87%",
+    "uptimeMonth": "99.93%",
     "uptimeYear": "99.69%",
     "time": 485,
-    "timeDay": 478,
-    "timeWeek": 470,
+    "timeDay": 501,
+    "timeWeek": 480,
     "timeMonth": 541,
     "timeYear": 485,
     "dailyMinutesDown": {
@@ -58,7 +58,7 @@
       "2026-09-01": 68,
       "2026-10-18": 17,
       "2026-11-26": 17,
-      "2026-12-10": 0
+      "2026-12-10": 14
     }
   },
   {
@@ -187,7 +187,7 @@
     "uptime": "92.65%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "15.40%",
+    "uptimeMonth": "15.37%",
     "uptimeYear": "92.65%",
     "time": 2276,
     "timeDay": 1770,
@@ -235,7 +235,7 @@
       "2026-05-02": 17,
       "2026-05-11": 33,
       "2026-05-19": 83,
-      "2026-12-10": 259,
+      "2026-12-10": 272,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
