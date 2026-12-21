@@ -4,37 +4,24 @@ repo: status.shoppermx.com
 sites:
   - name: Public Website
     url: https://www.incontextsolutions.com
-    type: globalping
   - name: ShopperMX
     url: https://www.shoppermx.com
-    type: globalping
   - name: My ShopperMX
     url: https://my.shoppermx.com
-    type: globalping
   - name: Help Site
     url: https://help.shoppermx.com
-    type: globalping
   - name: EveryMan API
     url: https://everyman.shoppermx.com
-    type: globalping
-  - name: OIDC / SSO
-    url: https://sso.shoppermx.io/version
-    type: globalping
   - name: Identity API
     url: https://identity.shoppermx.com/Service.svc
-    type: globalping
   - name: Ops Dashboard
     url: https://ops.shoppermx.io
-    type: globalping
   - name: Trust Hub
     url: https://trust.incontextsolutions.com
-    type: globalping
   - name: Studio
     url: https://studio.shoppermx.com
-    type: globalping
   - name: Research Hub
     url: https://research.shoppermx.com
-    type: globalping
 
 status-website:
   cname: status.shoppermx.com
